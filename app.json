@@ -1,0 +1,16 @@
+{
+  "id": "cast",
+  "version": "1.0.0",
+  "format": 2,
+  "name": {"tr": "FOS Cast", "en": "FOS Cast", "de": "FOS Cast", "zh": "FOS Cast"},
+  "summary": {
+    "tr": "iPhone, iPad, Mac, Android ve Windows ekranını televizyonda göster.",
+    "en": "Show the screen of iPhone, iPad, Mac, Android and Windows on the TV.",
+    "de": "Zeigt den Bildschirm von iPhone, iPad, Mac, Android und Windows auf dem Fernseher.",
+    "zh": "在电视上显示 iPhone、iPad、Mac、Android 和 Windows 的屏幕。"
+  },
+  "notice": "UxPlay",
+  "icon": "cast",
+  "colors": ["#7a5cff", "#4a2fd0"],
+  "abilities": ["cast"]
+}
